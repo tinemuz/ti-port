@@ -5,42 +5,43 @@
   "scripts": {
     "dev": "astro dev",
     "start": "astro dev",
-    "build": "astro check && astro build",
+    "build": "tsc --noEmit --runExternalCode && astro build",
+    "check": "tsc --noEmit --runExternalCode",
     "preview": "astro preview",
     "astro": "astro"
   },
   "dependencies": {
-    "@astrojs/check": "^0.9.12",
-    "@astrojs/markdown-remark": "^7.3.10",
-    "@astrojs/mdx": "^8.0.3",
-    "@astrojs/react": "^7.1.10",
+    "@astrojs/markdown-remark": "^7.4.0",
+    "@astrojs/mdx": "^8.2.1",
+    "@astrojs/react": "^7.1.11",
     "@astrojs/sitemap": "^3.7.8",
     "@fancyapps/ui": "^6.1.15",
     "@fontsource-variable/spline-sans-mono": "^5.3.1",
     "@tailwindcss/typography": "^0.5.20",
     "@tailwindcss/vite": "^4.3.5",
-    "@types/react": "^19.2.18",
-    "@types/react-dom": "^19.2.5",
-    "astro": "^7.2.9",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "astro": "^7.5.3",
     "astro-compress": "^2.4.4",
-    "react": "^19.2.9",
-    "react-dom": "^19.2.9",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
     "rehype-katex": "^7.0.1",
     "remark-math": "^6.0.0",
-    "tailwindcss": "^4.3.3",
-    "typescript": "^6.0.3"
+    "tailwindcss": "^4.3.5",
+    "typescript": "^7.1.2"
   },
   "overrides": {
     "rollup": "npm:@rollup/wasm-node",
     "zod": "^4.3.6"
   },
   "devDependencies": {
+    "@astrojs/ts-content-mapper": "^0.2.1",
     "@flydotio/dockerfile": "^0.7.16",
-    "@rollup/plugin-typescript": "^12.3.1",
-    "prettier": "3.9.10",
+    "@rollup/plugin-typescript": "^12.4.0",
+    "prettier": "3.10.3",
     "prettier-plugin-astro": "^1.1.2",
     "prettier-plugin-tailwindcss": "^0.8.1",
-    "sharp": "^0.35.4",
+    "sharp": "^0.35.6",
     "vite-plugin-image-optimizer": "^2.0.3"
   }
 }
