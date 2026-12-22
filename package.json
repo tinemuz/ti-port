@@ -5,8 +5,8 @@
   "scripts": {
     "dev": "astro dev",
     "start": "astro dev",
-    "build": "tsc --noEmit --runExternalCode && astro build",
-    "check": "tsc --noEmit --runExternalCode",
+    "build": "astro sync && tsc --noEmit --runExternalCode && astro build",
+    "check": "astro sync && tsc --noEmit --runExternalCode",
     "preview": "astro preview",
     "astro": "astro"
   },
